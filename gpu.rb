@@ -5,21 +5,21 @@
 class Gpu < Formula
   desc "GPU.ai command-line interface — provision and manage GPU instances from your terminal."
   homepage "https://gpu.ai"
-  version "1.6.3"
+  version "1.6.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.3/gpu_1.6.3_darwin_amd64.tar.gz"
-      sha256 "20df9081708f72e11106de0f47fc1fb4d519ef1d7ff0126311d9c8a2a8d1cb45"
+      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.4/gpu_1.6.4_darwin_amd64.tar.gz"
+      sha256 "03e9c4a0ccffc124fcf42cea286e958801e64870495f3d1baf6f2548e5c31d08"
 
       define_method(:install) do
         bin.install "gpu"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.3/gpu_1.6.3_darwin_arm64.tar.gz"
-      sha256 "7ee849a34ae8816c55031899b7558e23227f884576add79b4dbd0a7e7f1d6236"
+      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.4/gpu_1.6.4_darwin_arm64.tar.gz"
+      sha256 "6b7dc3cc5f00c14bb1ce18de9772cf55e90d1a3165a15c5c90879ea17dd41af1"
 
       define_method(:install) do
         bin.install "gpu"
@@ -29,15 +29,15 @@ class Gpu < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.3/gpu_1.6.3_linux_amd64.tar.gz"
-      sha256 "785d3519e2193539bcb966534a0efc6fb63663d5dbdb47d1bb0f95d354ebbe75"
+      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.4/gpu_1.6.4_linux_amd64.tar.gz"
+      sha256 "9a50a14752c18bd74bccceb2ac653688bd9058271c096a111cdb22b430d06719"
       define_method(:install) do
         bin.install "gpu"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.3/gpu_1.6.3_linux_arm64.tar.gz"
-      sha256 "d5462f596bec0b09fb47dd6134d150902f86f8df28ed5958749cca563d7b0398"
+      url "https://github.com/gpuai-dev/gpu-cli/releases/download/v1.6.4/gpu_1.6.4_linux_arm64.tar.gz"
+      sha256 "ac577f0affd7abbd1190e1437550ed18cf78a66fb11df3b17d9573d4141d1cfb"
       define_method(:install) do
         bin.install "gpu"
       end
